@@ -1,0 +1,161 @@
+{
+  "players": {
+    "gm-amira": {
+      "id": "gm-amira",
+      "name": "Amira Hassan",
+      "elo": 2485,
+      "wins": 194,
+      "losses": 41,
+      "draws": 38,
+      "country": "EG",
+      "isBotMaster": true,
+      "updatedAt": 1797969681321
+    },
+    "gm-lukas": {
+      "id": "gm-lukas",
+      "name": "Lukas Berg",
+      "elo": 2390,
+      "wins": 162,
+      "losses": 48,
+      "draws": 29,
+      "country": "DE",
+      "isBotMaster": true,
+      "updatedAt": 1797969681321
+    },
+    "gm-omar": {
+      "id": "gm-omar",
+      "name": "Omar Al-Mansoor",
+      "elo": 2275,
+      "wins": 148,
+      "losses": 53,
+      "draws": 24,
+      "country": "SA",
+      "isBotMaster": true,
+      "updatedAt": 1797969681321
+    },
+    "gm-hana": {
+      "id": "gm-hana",
+      "name": "Hana Sato",
+      "elo": 2140,
+      "wins": 121,
+      "losses": 49,
+      "draws": 22,
+      "country": "JP",
+      "isBotMaster": true,
+      "updatedAt": 1797969681321
+    },
+    "gm-mateo": {
+      "id": "gm-mateo",
+      "name": "Mateo Silva",
+      "elo": 1980,
+      "wins": 95,
+      "losses": 54,
+      "draws": 19,
+      "country": "BR",
+      "isBotMaster": true,
+      "updatedAt": 1797969681321
+    },
+    "gm-youssef": {
+      "id": "gm-youssef",
+      "name": "Youssef Karim",
+      "elo": 1840,
+      "wins": 82,
+      "losses": 47,
+      "draws": 16,
+      "country": "MA",
+      "isBotMaster": true,
+      "updatedAt": 1797969681321
+    },
+    "gm-claire": {
+      "id": "gm-claire",
+      "name": "Claire Dubois",
+      "elo": 1690,
+      "wins": 67,
+      "losses": 45,
+      "draws": 12,
+      "country": "FR",
+      "isBotMaster": true,
+      "updatedAt": 1797969681321
+    },
+    "gm-samir": {
+      "id": "gm-samir",
+      "name": "Samir Nabil",
+      "elo": 1520,
+      "wins": 54,
+      "losses": 42,
+      "draws": 11,
+      "country": "JO",
+      "isBotMaster": true,
+      "updatedAt": 1797969681321
+    },
+    "player_2yrrss4m": {
+      "id": "player_2yrrss4m",
+      "name": "Player",
+      "elo": 1200,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "country": "GL",
+      "updatedAt": 1797969774507
+    },
+    "player_mtru0p9v": {
+      "id": "player_mtru0p9v",
+      "name": "Player",
+      "elo": 1200,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "country": "GL",
+      "updatedAt": 1797972704338
+    }
+  },
+  "friends": {},
+  "tournaments": [
+    {
+      "id": "t-blitz-arena",
+      "name": "Friday Night Blitz Arena",
+      "nameAr": "بطولة الخاطف الأسبوعية",
+      "timeControlId": "blitz-3-2",
+      "maxPlayers": 32,
+      "status": "live",
+      "joinedPlayerIds": [
+        "gm-amira",
+        "gm-omar",
+        "gm-hana",
+        "gm-mateo"
+      ],
+      "startsInLabel": "Live now · 1h 40m left",
+      "startsInLabelAr": "مباشر الآن · متبقي 1 س 40 د"
+    },
+    {
+      "id": "t-rapid-open",
+      "name": "Open Rapid Cup",
+      "nameAr": "كأس الشطرنج السريع المفتوح",
+      "timeControlId": "rapid-10-0",
+      "maxPlayers": 64,
+      "status": "upcoming",
+      "joinedPlayerIds": [
+        "gm-lukas",
+        "gm-youssef",
+        "gm-claire"
+      ],
+      "startsInLabel": "Starts in 45 min",
+      "startsInLabelAr": "تبدأ خلال 45 دقيقة"
+    },
+    {
+      "id": "t-bullet-sprint",
+      "name": "Midnight Bullet Sprint",
+      "nameAr": "سباق البوليت السريع",
+      "timeControlId": "bullet-1-0",
+      "maxPlayers": 24,
+      "status": "upcoming",
+      "joinedPlayerIds": [
+        "gm-samir",
+        "gm-omar"
+      ],
+      "startsInLabel": "Starts in 3 hours",
+      "startsInLabelAr": "تبدأ خلال 3 ساعات"
+    }
+  ],
+  "sharedGames": {}
+}

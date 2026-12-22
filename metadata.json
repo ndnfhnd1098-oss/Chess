@@ -1,0 +1,6 @@
+{
+  "name": "CHESS AI",
+  "description": "A complete 2D chess platform with free Stockfish 19 analysis, Gemini AI Chess Coach, online multiplayer, tactical academy, replay system, and Arabic/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
